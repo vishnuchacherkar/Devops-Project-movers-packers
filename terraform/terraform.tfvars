@@ -1,4 +1,4 @@
-aws_region   = "ap-sout-1"
+aws_region   = "ap-south-1"
 project_name = "packers-movers"
 
 my_ip = "203.192.225.192/32" 

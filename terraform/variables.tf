@@ -1,5 +1,5 @@
 variable "aws_region" {
-  default = "ap-sout-1"
+  default = "ap-south-1"
 }
 
 variable "project_name" {
