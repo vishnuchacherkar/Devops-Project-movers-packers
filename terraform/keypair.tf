@@ -15,3 +15,4 @@ resource "local_sensitive_file" "jenkins_private_key" {
   content         = tls_private_key.jenkins.private_key_openssh
   file_permission = "0600"
 }
+ 
